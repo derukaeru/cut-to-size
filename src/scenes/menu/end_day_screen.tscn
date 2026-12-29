@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bs33meowgk723"]
+
+[ext_resource type="Script" uid="uid://b5ews087r4dpx" path="res://src/scenes/menu/end_day_screen.gd" id="1_vimxp"]
+
+[node name="end_day_screen" type="Control" unique_id=104135127]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vimxp")
+
+[node name="background" type="ColorRect" parent="." unique_id=713532950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.021434637, 0.021434635, 0.021434633, 1)
