@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bedo6oxkftolk"]
+
+[ext_resource type="Script" uid="uid://d378wlqmtbqml" path="res://src/scenes/objects/cuttable_object.gd" id="1_qjbww"]
+
+[node name="CuttableObject" type="Node2D" unique_id=1427423244]
+script = ExtResource("1_qjbww")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1344292205]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=33187352]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=610520941]
+
+[connection signal="input_event" from="Area2D" to="." method="input"]
